@@ -15,3 +15,15 @@ What happens when you run one adder right after another adder? Which inputs get 
 Could we solve this with an intermediate function?
 
 </details>
+
+<details>
+<summary>Code</summary>
+<br>
+
+```python
+t: RunnableLambda[int, dict[str, int]] = RunnableLambda(
+    lambda x: {"a": x, "b": x}, name="transform"
+)
+```
+
+</details>
