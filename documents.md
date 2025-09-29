@@ -23,7 +23,7 @@ doc = Document(
 
 ## Exercise 01 | Adding numbers using runnables
 
-Load the './resources/some_file.md' markdown file as a document.
+Load the `./resources/some_file.md` markdown file as a document.
 
 Use a runnable that multiplies inputs from the A and B title headers and returns the result.
 
