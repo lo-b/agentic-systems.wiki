@@ -2,5 +2,5 @@
 
 Exercises:
 
-1. [Simple CV generation](./m04e01)
-2. [Specialized CV generation](./m04e02)
+1. [Simple CV generation](./prompt_chaining)
+2. [Specialized CV generation](./routing)

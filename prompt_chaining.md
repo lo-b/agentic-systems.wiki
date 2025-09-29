@@ -1,6 +1,6 @@
-# Prompt chaining exercise | CV outline generator
+# 04 Worfklows | CV outline generator
 
-Create a simple prompt chaining workflow, consisting of at most three tasks that generates a CV outline (EN) based on a
+Create a prompt chaining workflow, consisting of at most three tasks that generates a CV outline (EN) based on a
 job description.
 
 <details>

@@ -1,4 +1,4 @@
-# Routing exercise | Specialized CV outline generation
+# 04 Worfklows | Specialized CV outline generation
 
 ## Simple route workflow
 
