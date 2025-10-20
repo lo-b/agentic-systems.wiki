@@ -1,4 +1,4 @@
-# 05 Simple semi-autonomous agent
+# 05 | Semi-autonomous agent
 
 Create an agent that is able to perform GitHub Pull Request (PR) related tasks based on natural language.
 
