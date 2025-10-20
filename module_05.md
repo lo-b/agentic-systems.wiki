@@ -1,3 +1,4 @@
-# Autonomous Agent
+# Agents
 
-- [Simple agent](./simple_agent)
+- [Simple (semi-autonomous)](./simple_agent)
+- [Autonomous](./autonomous_agent)
