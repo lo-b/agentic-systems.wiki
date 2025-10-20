@@ -17,3 +17,19 @@ Example conversation:
 ## Exercise 01 | Description generation
 
 Create a chatbot that is able to update a pull request its description, based on files changed.
+
+<details>
+<summary>💡 Hint</summary>
+<br>
+
+_Binding tools to an LLM_ can be done in many ways. A rudimentary solution would be to hard-code the workflow itself
+(a graph with a pre-determined nodes & edges). However, this would not be 'agentic' and results in a lot of
+implementation using code.
+
+Instead, to get a good out-of-the box agentic/autonomous experience, you could do the following:
+
+1. Implement a ReAct agent (**using custom state**, useful to already add this for later exercises)
+2. Create a (custom) MCP server exposing necessary GitHub actions and context.
+   > I did not get the official GitHub MCP server working; created a custom MCP server, wrapping GitHub API calls.
+
+</details>
