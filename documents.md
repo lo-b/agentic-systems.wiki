@@ -19,7 +19,7 @@ doc = Document(
 ```
 
 > You will probably work with documents _returned by some loader_. LangChain supports a lot of document loaders out of
-> the box; see [Document loaders](https://python.langchain.com/docs/integrations/document_loaders/).
+> the box; see [Document loaders](https://docs.langchain.com/oss/python/integrations/document_loaders).
 
 ## Exercise 01 | Adding numbers using runnables
 
