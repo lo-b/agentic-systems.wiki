@@ -35,14 +35,16 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 
 ### Post-installation
 
-1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that can easily be
-   run by laptops locally. Either the Ollama UI or the CLI/terminal: `ollama pull qwen3:0.6b`. If you have a more
-   capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama
+1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that most laptops
+   will be able to run (in reasonable time). Either use the Ollama UI or the CLI/terminal: `ollama pull qwen3:0.6b`. If
+   you have a more capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama
    models](https://ollama.com/search) and bring your own.
    > 🔥 If you do end up bringing your own, please state so whenever you have a question and I'm helping with
    > debugging.
-2. Run health check python script to check if everything works: `uv run checkhealth.py`
+2. Run the health check python script to check if everything works correctly: `uv run checkhealth.py`
 
 ### See also
 
-For a 'TLDR' of (short intro to) Python, see [Learn X in Y Minutes](https://learnxinyminutes.com/python).
+- [Learn X in Y Minutes](https://learnxinyminutes.com/python) for a 'TLDR' of (short intro to) Python, in particular
+  the sections about (starting with; search using `Ctrl + f`) `# Dictionaries`, `# Lists`, `4. Functions` and
+  `6. Classes`.
