@@ -1,26 +1,29 @@
 # Getting started
 
-## pre-requisites
+Below are all the requirements to run the project and start coding. Apart from the _System_ and _See also_ sections,
+**all sections/steps are required**.
 
 ### System
 
-Ensure you system is up-to-date and you have the latest GPU drivers.
+Ensure your system is up-to-date and you have the latest GPU drivers ([see the GPU section](./gpu.md)).
 
-#### For windows user
+### Pre-requisites
 
-- Run a system update
-- Ensure you have the latest GPU drivers; see the gpu section.
+1. **_clone the project_** (e.g. `git clone https://github.com/lo-b/agentic-systems`)
+2. Open a terminal in the directory where you cloned the project and run `uv sync` to download the correct python
+   version and required packages.
 
-### Account
+### Accounts
 
 1. GitHub account; [create one here](https://github.com/signup).
 2. LangSmith; [create one here](https://github.com/signup).
    > Set up a tracing project
+3. Qdrant account; [create one here](https://login.cloud.qdrant.io/)
 
 ### Software
 
-0. **_clone the project_** (e.g. `git clone https://github.com/lo-b/agentic-systems`)
 1. **_uv_** ☀️: a Python package and project manager.
+   > ⚠️ **No need to manually install python**, _uv_ will install this for you.
    - [macOS](https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_1)
    - [Windows](https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_2)
 2. **_docker_** 🐋: to run containerized workloads
@@ -29,3 +32,17 @@ Ensure you system is up-to-date and you have the latest GPU drivers.
 3. **_ollama_** 🦙: run local LLM models with ease (using docker)
    - [macOS](https://ollama.com/download/mac)
    - [Windows](https://ollama.com/download/windows)
+
+### Post-installation
+
+1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that can easily be
+   run by laptops locally. Either the Ollama UI or the CLI/terminal: `ollama pull qwen3:0.6b`. If you have a more
+   capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama
+   models](https://ollama.com/search) and bring your own.
+   > 🔥 If you do end up bringing your own, please state so whenever you have a question and I'm helping with
+   > debugging.
+2. Run health check python script to check if everything works: `uv run checkhealth.py`
+
+### See also
+
+For a 'TLDR' of (short intro to) Python, see [Learn X in Y Minutes](https://learnxinyminutes.com/python).
