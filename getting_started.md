@@ -5,7 +5,7 @@ Below are all the requirements to run the project and start coding. Apart from t
 
 ### System
 
-Ensure your system is up-to-date and you have the latest GPU drivers ([see the GPU section](./gpu.md)).
+Ensure your system is up-to-date and you have the latest GPU drivers ([see the GPU section](./gpu)).
 
 ### Pre-requisites
 
