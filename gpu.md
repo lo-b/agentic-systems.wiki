@@ -1,7 +1,7 @@
 # GPU drivers and info
 
 Most laptop CPUs (whether from Intel/AMD) come with _integrated graphics_, i.e. a chip that has both a CPU and GPU,
-albeit a one with limited performance.
+albeit one with limited performance.
 
 **If your laptop has** a _dedicated graphics card_ (i.e. an `NVIDIA RTX 3060` GPU), some calculations can be sped up
 drastically.
