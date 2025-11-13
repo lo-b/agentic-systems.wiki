@@ -1,5 +1,7 @@
 # Exploration of Agentic Systems
 
+- [Getting started](./getting_started): correctly set up your system by following this step-by-step guide.
+
 ## Material overview
 
 - [`module_01`](./module_01): LangChain fundamentals
