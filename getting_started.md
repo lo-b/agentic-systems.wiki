@@ -7,19 +7,6 @@ Below are all the requirements to run the project and start coding. Apart from t
 
 Ensure your system is up-to-date and you have the latest GPU drivers ([see the GPU section](./gpu)).
 
-### Pre-requisites
-
-1. **_clone the project_** (e.g. `git clone https://github.com/lo-b/agentic-systems`)
-2. Open a terminal in the directory where you cloned the project and run `uv sync` to download the correct python
-   version and required packages.
-
-### Accounts
-
-1. GitHub account; [create one here](https://github.com/signup).
-2. LangSmith; [create one here](https://github.com/signup).
-   > Set up a tracing project
-3. Qdrant account; [create one here](https://login.cloud.qdrant.io/)
-
 ### Software
 
 1. **_uv_** ☀️: a Python package and project manager.
@@ -32,6 +19,21 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 3. **_ollama_** 🦙: run local LLM models with ease (using docker)
    - [macOS](https://ollama.com/download/mac)
    - [Windows](https://ollama.com/download/windows)
+
+### Pre-requisites
+
+1. **_clone the project_** (e.g. `git clone https://github.com/lo-b/agentic-systems`)
+2. Inside the repository/directory, create a new file called `.env` and paste [the sample
+   file](https://github.com/lo-b/agentic-systems?tab=readme-ov-file#sample-env-file) contents shown in the README.
+3. Open a terminal in the directory where you cloned the project and run `uv sync` to download the correct python
+   version and required packages.
+
+### Accounts & API keys
+
+1. GitHub account; [create one here](https://github.com/signup).
+2. LangSmith; [follow the setup here](./langsmith_observability_sign_up).
+   > Set up a tracing project
+3. Qdrant account; [Setup a vector store](./qdrant_vector_database_sign_up)
 
 ### Post-installation
 
