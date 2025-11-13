@@ -19,13 +19,22 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 3. **_ollama_** 🦙: run local LLM models with ease (using docker)
    - [macOS](https://ollama.com/download/mac)
    - [Windows](https://ollama.com/download/windows)
+4. **_Visual studio code (VSCode)_**: text editor
+   - [windows](https://code.visualstudio.com/docs/setup/windows)
+   - [macOS](https://code.visualstudio.com/docs/setup/mac)
 
 ### Pre-requisites
 
 1. **_clone the project_** (e.g. `git clone https://github.com/lo-b/agentic-systems`)
-2. Inside the repository/directory, create a new file called `.env` and paste [the sample
+2. Open the repo in VSCode by running `code agentic-systems` or manually open the directory/folder.
+3. Install the **_Workspace recommended extensions_**:
+   |using pop-up|filter by recommended|
+   |---|---|
+   |![vscode-recommended-exts-install-popup](./assets/vscode-recommended-exts-install-popup.png)|![vscode-recommended-exts-filter](./assets/vscode-recommended-exts-filter.png)|
+
+4. Inside the repository/directory, create a new file called `.env` and paste [the sample
    file](https://github.com/lo-b/agentic-systems?tab=readme-ov-file#sample-env-file) contents shown in the README.
-3. Open a terminal in the directory where you cloned the project and run `uv sync` to download the correct python
+5. Open a terminal in the directory where you cloned the project and run `uv sync` to download the correct python
    version and required packages.
 
 ### Accounts & API keys
