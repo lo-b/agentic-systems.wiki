@@ -39,10 +39,12 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 
 ### Accounts & API keys
 
-1. GitHub account; [create one here](https://github.com/signup).
-2. LangSmith; [follow the setup here](./langsmith_observability_sign_up).
-   > Set up a tracing project
-3. Qdrant account; [Setup a vector store](./qdrant_vector_database_sign_up)
+1. **_GitHub_**; [create one here](https://github.com/signup).
+2. **_LangSmith_**; [follow the setup here](./langsmith_observability_sign_up).
+   > Used for tracing (debugging) LLM calls and required when running LangGraph (+ interactive UI) locally.
+3. **_Qdrant_**; [setup a vector store](./qdrant_vector_database_sign_up)
+   > Vector similarity search engine; store, search and manage LLM context as a point/embedding in a (specialized
+   > vector) DB.
 
 ### Post-installation
 
