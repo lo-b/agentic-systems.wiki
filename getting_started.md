@@ -28,6 +28,8 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 1. **_clone the project_** (e.g. `git clone https://github.com/lo-b/agentic-systems`)
 2. Open the repo in VSCode by running `code agentic-systems` or manually open the directory/folder.
 3. Install the **_Workspace recommended extensions_**:
+   > **_Right click_** > **_Open image in new tab_** to view img in detail
+
    |using pop-up|filter by recommended|
    |---|---|
    |![vscode-recommended-exts-install-popup](./assets/vscode-recommended-exts-install-popup.png)|![vscode-recommended-exts-filter](./assets/vscode-recommended-exts-filter.png)|
