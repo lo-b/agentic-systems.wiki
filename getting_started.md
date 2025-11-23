@@ -20,8 +20,8 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
    - [macOS](https://ollama.com/download/mac)
    - [Windows](https://ollama.com/download/windows)
 4. **_Visual studio code (VSCode)_**: text editor
-   - [windows](https://code.visualstudio.com/docs/setup/windows)
    - [macOS](https://code.visualstudio.com/docs/setup/mac)
+   - [windows](https://code.visualstudio.com/docs/setup/windows)
 
 ### Pre-requisites
 
@@ -36,7 +36,12 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 
 4. Inside the repository/directory, create a new file called `.env` and paste [the sample
    file](https://github.com/lo-b/agentic-systems?tab=readme-ov-file#sample-env-file) contents shown in the README.
-5. Open a terminal in the directory where you cloned the project and run `uv sync` to download the correct python
+5. Open a terminal in the directory where you cloned the project and run
+
+   ```shell
+   uv sync
+   ```
+   to download the correct python
    version and required packages.
 
 ### Accounts & API keys
