@@ -9,3 +9,7 @@
 - `module_03`: augmented LLM
 - [`module_04`](./module_04): compositional workflows
 - [`module_05`](./module_05): autonomous agent
+
+## Additional resources
+
+- [Dive deeper](./additional_resources.md)
