@@ -12,4 +12,4 @@
 
 ## Additional resources
 
-- [Dive deeper](./additional_resources.md)
+- [Dive deeper](./additional_resources)
