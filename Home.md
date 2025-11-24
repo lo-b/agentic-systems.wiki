@@ -4,6 +4,10 @@
 
 ## Material overview
 
+Material is separated in modules, with increasing difficulty (less hints as you progress).
+
+Solutions to all modules are available [in the solutions branch](https://github.com/lo-b/agentic-systems/tree/solutions) in their respective directory.
+
 - [`module_01`](./module_01): LangChain fundamentals
 - [`module_02`](./module_02): store and retrieve text-based context.
 - `module_03`: augmented LLM
