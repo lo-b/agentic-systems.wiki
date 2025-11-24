@@ -10,21 +10,25 @@ Using the _previously created_ `adder` **_runnable_**, create a chain of two add
 <summary>💡 Hint</summary>
 <br>
 
-What happens when you run one adder right after another adder? Which inputs get passed, and what is the output?
+Use `RunnableSequence` to execute **_runnables_** in sequence.
 
-Could we solve this with an intermediate function?
+What happens when you run one adder right after another adder? (Which inputs get passed, and what is the output?)
 
-</details>
+How could we solve this?
 
 <details>
 <summary>Code</summary>
 <br>
+
+You can use this runnable `t` to transform a single digit input into a dictionary with two keys (`a` and `b`) containing a number.
 
 ```python
 t: RunnableLambda[int, dict[str, int]] = RunnableLambda(
     lambda x: {"a": x, "b": x}, name="transform"
 )
 ```
+
+</details>
 
 </details>
 
