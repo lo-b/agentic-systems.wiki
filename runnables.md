@@ -2,7 +2,17 @@
 
 ## Exercise 01 | Add One
 
-Write a function based runnable that adds one to the input and returns it.
+Write a _function based runnable_ that, when invoked, adds one to the input and returns it.
+
+<details>
+<summary>💡 Hint</summary>
+<br>
+
+1. import the `RunnableLambda` class
+2. create a new function that `returns` the (incremented) input
+3. wrap the function (name) in a runnable lamda
+4. `invoke` the runnable with some input
+</details>
 
 ## Exercise 02 | Adder
 
