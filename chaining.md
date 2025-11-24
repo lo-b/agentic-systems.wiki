@@ -53,7 +53,7 @@ dict_parallel = RunnableParallel({"a": joke_chain, "b": poem_chain})
 
 Create a _sequential chain_ with the following signature:
 
-`f(a, b) -> c` (a function that takes two inputs `a`, `b` and returns an output `c`), and the following chain:
+`f(a, b) -> c` (a function that takes two inputs `a`, `b` and returns and single output `c`), and the following steps:
 
 1. run the adder in parallel
 2. run the adder, again, on the output of _step 1_.
@@ -75,6 +75,18 @@ A dictionary itself is not a runnable.
 <details>
 <summary>💡 Hint</summary>
 
-Use `RunnablePassthrough`.
+Use `RunnablePassthrough` and a dictionary.
+
+<details>
+<summary>Code</summary>
+<br>
+
+```python
+lcel_parallel = RunnablePassthrough() | { 
+    # ...
+}
+```
+
+</details>
 
 </details>
