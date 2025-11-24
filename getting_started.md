@@ -36,13 +36,14 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 
 4. Inside the repository/directory, create a new file called `.env` and paste [the sample
    file](https://github.com/lo-b/agentic-systems?tab=readme-ov-file#sample-env-file) contents shown in the README.
-5. Open a terminal in the directory where you cloned the project and run
+5. Open a terminal in (or navigate to) _the directory where you cloned the project_ and run
 
    ```shell
    uv sync
    ```
-   to download the correct python
-   version and required packages.
+   which will download the correct python version and required packages.
+   > To open a new terminal in VSCode go to > **_Terminal_** > **_New terminal_**
+6. _Restart VSCode_ to ensure the virtual environment (containing python + packages/dependencies) is loaded for correct 'intellisense' (hover over method/function to get documentation, autocompletion, etc.).
 
 ### Accounts & API keys
 
@@ -55,13 +56,25 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 
 ### Post-installation
 
-1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that most laptops
-   will be able to run (in reasonable time). Either use the Ollama UI or the CLI/terminal: `ollama pull qwen3:0.6b`. If
-   you have a more capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama
-   models](https://ollama.com/search) and bring your own.
-   > 🔥 If you do end up bringing your own, please state so whenever you have a question and I'm helping with
-   > debugging.
-2. Run the health check python script to check if everything works correctly: `uv run checkhealth.py`
+1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that most laptops will be able to run (in reasonable time). Either use the Ollama UI or the CLI/terminal:
+
+   ```shell
+   ollama pull qwen3:0.6b
+   ```
+   If you have a more capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama models](https://ollama.com/search) and bring your own.$^1$ $^2$
+    > 🔥 If you do end up bringing your own, please state so whenever you have a question and I'm helping with debugging.
+2. Run the health check python script to check if everything works correctly:
+   ```shell
+   uv run getting_started/healthcheck.py
+   ```
+
+> $^1$ : The amount of VRAM (video memory) required depends on the precision with which weights are stored.
+> 
+> To test whether your laptop is able to run a model, a decent test is to start with a model with `x`-billion parameters where `x` is the amount of VRAM of your GPU.
+> 
+> Run it (`ollama run <model_name>`) or use the Ollama (UI) app, and ask it a question or say 'hi' and observe if it finishes is reasonable time.
+
+> $^2$: On Apple silicon, e.g. a MacBook with an M4-chip and `48GB` of RAM, VRAM and RAM are shared. I.e. part of the total RAM can be used as VRAM.
 
 ### See also
 
