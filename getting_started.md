@@ -56,12 +56,12 @@ Ensure your system is up-to-date and you have the latest GPU drivers ([see the G
 
 ### Post-installation
 
-1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that most laptops will be able to run (in reasonable time). Either use the Ollama UI or the CLI/terminal:
+1. Download (pull) at least the `qwen3:0.6b` (size `522 MB`) model which is a relatively small model that most laptops will be able to run (in reasonable time). Either use the Ollama App or the CLI/terminal:
 
    ```shell
    ollama pull qwen3:0.6b
    ```
-   If you have a more capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama models](https://ollama.com/search) and bring your own.$^1$ $^2$
+   If you have a more capable dedicated GPU you can also pull the `qwen3:4b` (`2.5 GB`) model. Feel free to [search ollama models](https://ollama.com/search) and bring your own. $^1$ $^2$
     > 🔥 If you do end up bringing your own, please state so whenever you have a question and I'm helping with debugging.
 2. Run the health check python script to check if everything works correctly:
    ```shell
