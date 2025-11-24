@@ -36,6 +36,19 @@ t: RunnableLambda[int, dict[str, int]] = RunnableLambda(
 
 Using the _previously created_ `adder` **_runnable_**, create a **parallel chain** of adders (two in- and outputs).
 
+
+<details>
+<summary>💡 Hint</summary>
+
+Use `RunnableParallel`, which expects named arguments or a dict
+
+```python
+named_args_parallel = RunnableParallel(joke=joke_chain, poem=poem_chain)
+dict_parallel = RunnableParallel({"a": joke_chain, "b": poem_chain})
+```
+
+</details>
+
 ## Exercise 03 | Sequential Parallel
 
 Create a _sequential chain_ with the following signature:
@@ -44,12 +57,6 @@ Create a _sequential chain_ with the following signature:
 
 1. run the adder in parallel
 2. run the adder, again, on the output of _step 1_.
-
-<details>
-<summary>💡 Hint</summary>
-Build 'inside-out'; first build the parallel chain; then chain this again (as a sequence).
-
-</details>
 
 ## Exercise 04 | Sequence with LCEL
 
