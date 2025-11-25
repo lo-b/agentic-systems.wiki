@@ -3,6 +3,10 @@
 1. [Sign up](https://smith.langchain.com/) for a LangSmith account:
 
 ![langsmith_signup](./assets/langsmith_signup.png)
+> 🔥 If you chose the EU WEST data region, add an additional environment variable to `.env`:
+> ```env
+> LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
+> ```
 
 2. When going thru the _onboarding_ process the first couple steps can be skipped
 

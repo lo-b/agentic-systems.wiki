@@ -1,5 +1,14 @@
 # Fixing common issues
 
+## LangSmith error: failed to POST
+
+```text
+Failed to send compressed multipart ingest: langsmith.utils.LangSmithError: Failed to POST https://api.smith.langchain.com/runs/multipart in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/runs/multipart', '{"error":"Forbidden"}\n') ?
+```
+
+It is probably the case that you chose a data region in EU West, ad
+Add an additional env variable to `.env`:
+
 ## 'Exception in ASGI application'
 
 ```text
